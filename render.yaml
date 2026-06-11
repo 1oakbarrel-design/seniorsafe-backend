@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: seniorsafe-backend
+    runtime: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_SECRET
+        value: raj2025
+      - key: JWT_SECRET
+        value: seniorsafe2025secure
+      - key: FRONTEND_URL
+        value: https://seniorsafe.pages.dev
+      - key: STRIPE_SECRET_KEY
+        value: sk_test_placeholder
+      - key: STRIPE_WEBHOOK_SECRET
+        value: whsec_placeholder
+      - key: FREE_SCANS_PER_MONTH
+        value: "5"
+      - key: ANTHROPIC_API_KEY
+        sync: false
